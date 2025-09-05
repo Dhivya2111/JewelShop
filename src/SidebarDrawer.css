@@ -1,0 +1,52 @@
+/* ---- hamburger trigger ---- */
+.hamburger {
+  position: fixed;
+  top: 14px;
+  left: 14px;
+  z-index: 1100;
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  font-size: 1.4rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ---- dark overlay ---- */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1098;
+}
+
+/* ---- sliding drawer ---- */
+.drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 240px;
+  background: #101010;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.2);
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1099;
+  padding: 50px 15px 15px;
+}
+.drawer.show { transform: translateX(0); }
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.drawer ul { list-style: none; padding: 0; margin-top: 10px; }
+.drawer li { margin: 8px 0; }
+.drawer a  { text-decoration: none; color: #333; font-weight: 600; }
